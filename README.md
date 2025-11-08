@@ -139,7 +139,7 @@ The tests cover basic success, retry-to-DLQ behavior, invalid-command handling, 
 
 Record a short CLI walkthrough and add the public link here:
 
-- Demo link: _<add recording link>_
+- Demo link: [CLI walkthrough recording](https://drive.google.com/file/d/1_Oeu0U-j_xiYwdhjr8FNOYXxDvOd3UhH/view?usp=sharing)
 
 ## Future Enhancements
 
